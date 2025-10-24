@@ -1,9 +1,9 @@
 import json
 import os
 import logging
-from db import get_conn
-from chunker import chunk_text
-from embedder_ollama import get_embeddings_batch
+from app.db import get_conn
+from app.chunker import chunk_text
+from app.embedder_ollama import get_embeddings_batch
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 
